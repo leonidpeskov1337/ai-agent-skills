@@ -18,8 +18,8 @@
     "conventional-changelog-writer": "9.3.0"
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
     "markdownlint-cli2": "0.24.0",
     "semantic-release": "25.0.9",
     "@semantic-release/commit-analyzer": "13.0.1",
